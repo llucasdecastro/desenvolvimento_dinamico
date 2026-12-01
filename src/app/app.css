@@ -22,7 +22,7 @@
 
 .menu {
   display: flex;
-  gap: 4px;
+  gap: 0;
   flex-wrap: wrap;
 }
 
@@ -30,7 +30,7 @@
   text-decoration: none;
   color: #c9dcf3;
   font-size: 14px;
-  padding: 8px 14px;
+  padding: 8px 10px;
   border-bottom: 3px solid transparent;
 }
 
