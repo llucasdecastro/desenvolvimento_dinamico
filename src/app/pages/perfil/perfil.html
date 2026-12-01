@@ -1,0 +1,27 @@
+<div class="container">
+  @if (perfil(); as p) {
+    <section class="card">
+      <h1>Olá, {{ p.firstName }} {{ p.lastName }}</h1>
+      <p class="sub">{{ p.email }}</p>
+    </section>
+  }
+
+  <section class="card">
+    <h2>Buscar CEP</h2>
+    <form (ngSubmit)="buscarCep()">
+      <label for="cep">CEP</label>
+      <div class="linha">
+        <input id="cep" name="cep" type="text" placeholder="40140-110" inputmode="numeric"
+               [ngModel]="cep()" (ngModelChange)="cep.set($event)" />
+        <button type="submit">Buscar</button>
+      </div>
+    </form>
+
+    @if (endereco(); as e) {
+      <p class="endereco">{{ e.rua }}, {{ e.bairro }}, {{ e.cidade }}/{{ e.uf }}</p>
+    }
+    @if (mensagemCep()) {
+      <p class="erro" role="alert">{{ mensagemCep() }}</p>
+    }
+  </section>
+</div>

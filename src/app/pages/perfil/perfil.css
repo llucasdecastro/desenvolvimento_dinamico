@@ -1,0 +1,11 @@
+.container { display: flex; flex-direction: column; gap: 20px; max-width: 560px; }
+.card { background: #fff; border: 1px solid var(--linha, #d3dbe4); border-radius: 8px; padding: 24px; }
+h1 { margin: 0 0 4px; font-size: 24px; color: var(--azul-escuro); }
+h2 { margin: 0 0 12px; font-size: 18px; color: var(--azul-escuro); }
+.sub { margin: 0; color: var(--tinta-2); }
+label { font-weight: 600; font-size: 14px; display: block; margin-bottom: 4px; }
+.linha { display: flex; gap: 8px; }
+input { flex: 1; padding: 8px 10px; border: 1px solid var(--linha, #d3dbe4); border-radius: 4px; font: inherit; }
+button { padding: 8px 16px; border: 0; border-radius: 4px; cursor: pointer; font: inherit; font-weight: 600; color: #fff; background: var(--azul-escuro); }
+.endereco { margin: 12px 0 0; font-weight: 600; }
+.erro { margin: 12px 0 0; color: #b32c45; font-size: 14px; }

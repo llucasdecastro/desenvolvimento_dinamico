@@ -1,0 +1,22 @@
+<div class="container">
+  <section class="card">
+    <h1>Entrar</h1>
+    <p class="dica">Para treinar: usuário <code>emilys</code>, senha <code>emilyspass</code>.</p>
+
+    <form (ngSubmit)="entrar()">
+      <label for="usuario">Usuário</label>
+      <input id="usuario" name="usuario" type="text" autocomplete="username"
+             [ngModel]="usuario()" (ngModelChange)="usuario.set($event)" />
+
+      <label for="senha">Senha</label>
+      <input id="senha" name="senha" type="password" autocomplete="current-password"
+             [ngModel]="senha()" (ngModelChange)="senha.set($event)" />
+
+      @if (erro()) {
+        <p class="erro" role="alert">{{ erro() }}</p>
+      }
+
+      <button type="submit">Entrar</button>
+    </form>
+  </section>
+</div>
